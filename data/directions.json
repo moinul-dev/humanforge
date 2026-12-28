@@ -1,0 +1,380 @@
+[
+ {
+  "name": "Editorial Broadsheet",
+  "tags": "agency,portfolio,blog",
+  "when": "You have real words and want authority",
+  "layout": "12-col newspaper grid, rules between stories, drop cap, folio numbers",
+  "type": "High-contrast serif display + grotesque labels, small caps kickers",
+  "motion": "Almost none; underline sweeps and image scale on hover",
+  "avoid": "Cards, shadows, centred hero"
+ },
+ {
+  "name": "Swiss Poster",
+  "tags": "agency,saas,event",
+  "when": "One message must land in 2 seconds",
+  "layout": "Huge type bleeding off-edge, strict baseline grid, one red block",
+  "type": "Neo-grotesque, tight tracking, uppercase labels",
+  "motion": "Type slides on load, nothing else moves",
+  "avoid": "Gradients, rounded corners, decorative blobs"
+ },
+ {
+  "name": "Warm Paper Studio",
+  "tags": "agency,portfolio,local",
+  "when": "Small studio selling craft and care",
+  "layout": "Off-white paper, asymmetric two-col, taped-photo overlaps, margin notes",
+  "type": "Soft serif + humanist sans, italic asides",
+  "motion": "Gentle rise-in, hand-drawn underline draw",
+  "avoid": "Pure white, blue links, stock smiling teams"
+ },
+ {
+  "name": "Brutalist Concrete",
+  "tags": "portfolio,dev-tool,music",
+  "when": "Audience respects rawness over polish",
+  "layout": "Exposed grid lines, raw borders, monospace everything, table layouts",
+  "type": "Mono + condensed grotesque, all sizes from one scale",
+  "motion": "Instant state changes, marquee tickers",
+  "avoid": "Soft shadows, pastel, friendly illustration"
+ },
+ {
+  "name": "Darkroom",
+  "tags": "photography,film,portfolio",
+  "when": "Images are the product",
+  "layout": "Near-black canvas, full-bleed frames, captions like contact sheets",
+  "type": "Small grotesque captions, huge thin display",
+  "motion": "Slow crossfades, cursor becomes 'view'",
+  "avoid": "Colourful UI chrome competing with photos"
+ },
+ {
+  "name": "Bento Workshop",
+  "tags": "saas,dev-tool,ai",
+  "when": "Many features, one screen, no scrolling story",
+  "layout": "Uneven bento tiles, one tile live/demo, one tile a number",
+  "type": "Geometric sans, tabular numerals",
+  "motion": "Tiles stagger in; live tile actually animates data",
+  "avoid": "Equal tiles, emoji per tile, gradient tiles"
+ },
+ {
+  "name": "Retro Terminal",
+  "tags": "dev-tool,cli,open-source",
+  "when": "Developers are the buyers",
+  "layout": "Window chrome, command lines as hero, output as proof",
+  "type": "Mono display, syntax colours as palette",
+  "motion": "Typewriter lines, blinking cursor, copy-button feedback",
+  "avoid": "Marketing fluff above the fold"
+ },
+ {
+  "name": "Japanese Ma",
+  "tags": "wellness,architecture,tea",
+  "when": "Calm is the selling point",
+  "layout": "70% empty space, one object off-centre, vertical text accents",
+  "type": "Light serif, generous letter-spacing, tiny labels",
+  "motion": "Slow fades only; nothing bounces",
+  "avoid": "Filling space because it feels empty"
+ },
+ {
+  "name": "Art Deco Hotel",
+  "tags": "hospitality,luxury,event",
+  "when": "Glamour with geometry",
+  "layout": "Symmetrical arches, sunburst lines, framed panels, gold rules",
+  "type": "Deco display + elegant serif text",
+  "motion": "Lines draw themselves; doors open on scroll",
+  "avoid": "Neon, glassmorphism, casual copy"
+ },
+ {
+  "name": "Field Notes",
+  "tags": "outdoor,education,science",
+  "when": "Curiosity and observation",
+  "layout": "Graph-paper ground, sketches, annotations, specimen labels",
+  "type": "Handwritten accents + clean sans body",
+  "motion": "Draw-on diagrams, pin drops on a map",
+  "avoid": "Corporate blue, generic icons"
+ },
+ {
+  "name": "Neo-Bank Ledger",
+  "tags": "fintech,saas",
+  "when": "Money product that must feel precise",
+  "layout": "Ledger rows, tabular numbers, sparklines inline, dense but calm",
+  "type": "Grotesque + mono numerals, tabular figures everywhere",
+  "motion": "Numbers count once; rows highlight on hover",
+  "avoid": "Purple gradient, floating 3D coins"
+ },
+ {
+  "name": "Clinic Calm",
+  "tags": "health,wellness",
+  "when": "Trust without coldness",
+  "layout": "Soft blocks, big readable type, one reassuring photo, clear steps",
+  "type": "Rounded humanist sans, sentence case",
+  "motion": "Slow breathing-scale on one element",
+  "avoid": "Stock doctor pointing at hologram"
+ },
+ {
+  "name": "Market Stall",
+  "tags": "food,local,ecommerce",
+  "when": "Abundance and appetite",
+  "layout": "Dense colourful grid, price tags as design, chalkboard headers",
+  "type": "Chunky display + handwritten prices",
+  "motion": "Tags wiggle on hover; marquee of today's items",
+  "avoid": "Minimal white space worship"
+ },
+ {
+  "name": "Gallery White Cube",
+  "tags": "art,luxury,portfolio",
+  "when": "Work speaks, frame whispers",
+  "layout": "Vast white, one work per viewport, wall-label captions",
+  "type": "Tiny grotesque labels, no display font at all",
+  "motion": "Scroll is the only motion",
+  "avoid": "Hero headline competing with the art"
+ },
+ {
+  "name": "Y2K Chrome",
+  "tags": "music,fashion,gen-z",
+  "when": "Playful nostalgia, chrome and sticker energy",
+  "layout": "Sticker overlaps, chrome blobs, starbursts, rotated labels",
+  "type": "Bubble display + techno mono",
+  "motion": "Wobble, spin, cursor trails (tasteful, capped)",
+  "avoid": "Corporate restraint; also overdoing it into parody"
+ },
+ {
+  "name": "Nordic Cabin",
+  "tags": "hospitality,product,wellness",
+  "when": "Warm minimalism, wood and wool",
+  "layout": "Warm neutrals, big soft images, lots of air, left-aligned text",
+  "type": "Serif display, quiet sans, sentence case",
+  "motion": "Slow image parallax, fade-ups",
+  "avoid": "Pure white + grey (that is office, not cabin)"
+ },
+ {
+  "name": "Data Newsroom",
+  "tags": "media,saas,research",
+  "when": "Charts are the headline",
+  "layout": "Chart-first hero, annotated axes, source lines, methodology box",
+  "type": "Serif headlines, sans chart labels, mono numbers",
+  "motion": "Bars grow once when scrolled into view",
+  "avoid": "Decorative charts with fake data"
+ },
+ {
+  "name": "Fashion Editorial",
+  "tags": "fashion,ecommerce,beauty",
+  "when": "Desire through restraint and scale",
+  "layout": "Full-bleed imagery, type over image corners, index numbers",
+  "type": "Didone serif huge, tiny tracked-out labels",
+  "motion": "Image reveals with clip-path, slow zooms",
+  "avoid": "Cards with shadows and star ratings everywhere"
+ },
+ {
+  "name": "Workshop Manual",
+  "tags": "hardware,dev-tool,education",
+  "when": "Built things, explained honestly",
+  "layout": "Exploded diagrams, numbered steps, spec tables, safety-yellow accents",
+  "type": "Condensed grotesque + mono specs",
+  "motion": "Parts assemble on scroll",
+  "avoid": "Lifestyle photos hiding the product"
+ },
+ {
+  "name": "Seaside Postcard",
+  "tags": "travel,hospitality,local",
+  "when": "Place is the product",
+  "layout": "Postcard frames, stamp corners, handwritten captions, map strip",
+  "type": "Retro serif + handwriting accents",
+  "motion": "Postcards fan out on hover",
+  "avoid": "Generic travel-gradient hero"
+ },
+ {
+  "name": "Midnight Jazz Club",
+  "tags": "music,event,hospitality",
+  "when": "After-dark sophistication",
+  "layout": "Deep green/black, brass rules, programme-style listings",
+  "type": "Elegant serif italic + spaced caps",
+  "motion": "Spotlight glow follows pointer subtly",
+  "avoid": "Neon purple club clichés"
+ },
+ {
+  "name": "School Notebook",
+  "tags": "education,kids,language",
+  "when": "Learning that feels friendly, not corporate",
+  "layout": "Ruled lines, margin doodles, sticker rewards, big tap targets",
+  "type": "Rounded display, clear sans body",
+  "motion": "Doodles draw in; correct answers pop",
+  "avoid": "Dashboard-grey admin look"
+ },
+ {
+  "name": "Legal Gravitas",
+  "tags": "legal,finance,consulting",
+  "when": "Seriousness is the brand",
+  "layout": "Centred crest-like lockup, narrow measure, numbered practice areas",
+  "type": "Classic serif, small caps, no sans display",
+  "motion": "None. Stillness signals confidence",
+  "avoid": "Startup slang, bright accent buttons"
+ },
+ {
+  "name": "Streetwear Drop",
+  "tags": "fashion,ecommerce,music",
+  "when": "Scarcity and heat",
+  "layout": "Countdown, huge product, grid of drops, sold-out stamps",
+  "type": "Condensed black display, mono prices",
+  "motion": "Ticker, glitch on hover (brief)",
+  "avoid": "Explaining too much; let the drop speak"
+ },
+ {
+  "name": "Botanical Apothecary",
+  "tags": "beauty,wellness,food",
+  "when": "Natural, crafted, ingredient-led",
+  "layout": "Cream ground, botanical line art, label-style panels, seals",
+  "type": "Old-style serif + letterpress labels",
+  "motion": "Leaves sway almost imperceptibly",
+  "avoid": "Clinical white + teal wellness cliché"
+ },
+ {
+  "name": "Space Agency",
+  "tags": "ai,dev-tool,science",
+  "when": "Technical ambition without sci-fi cheese",
+  "layout": "Black, blueprint grids, telemetry rows, mission-patch badge",
+  "type": "Grotesque + mono telemetry, tracked caps",
+  "motion": "Counters, orbit lines drawing, status blinks",
+  "avoid": "Purple nebula gradients and glow text"
+ },
+ {
+  "name": "Civic Service",
+  "tags": "government,nonprofit,education",
+  "when": "Everyone must succeed, including on old phones",
+  "layout": "Plain language, huge tap targets, step-by-step, print-friendly",
+  "type": "System sans, 18px+, high contrast",
+  "motion": "None beyond focus states",
+  "avoid": "Carousels, modals, clever navigation"
+ },
+ {
+  "name": "Record Store",
+  "tags": "music,ecommerce,media",
+  "when": "Browsing as pleasure",
+  "layout": "Crate-digging grid, genre tabs as dividers, staff-pick stickers",
+  "type": "Grotesque + hand-written pick notes",
+  "motion": "Sleeves slide out on hover",
+  "avoid": "Algorithmic 'for you' sameness"
+ },
+ {
+  "name": "Architecture Portfolio",
+  "tags": "architecture,agency",
+  "when": "Space, light, restraint",
+  "layout": "Plans and photos side by side, coordinates, project index table",
+  "type": "Light grotesque, tiny labels, big numerals",
+  "motion": "Plan lines draw; photos fade",
+  "avoid": "Marketing adjectives; show drawings"
+ },
+ {
+  "name": "Toybox",
+  "tags": "kids,game,education",
+  "when": "Joy first, parents second",
+  "layout": "Chunky shapes, primary colours with one twist, big characters",
+  "type": "Rounded chunky display",
+  "motion": "Squash-and-stretch buttons, confetti on success",
+  "avoid": "Muted corporate palette"
+ },
+ {
+  "name": "Noir Detective",
+  "tags": "game,media,book",
+  "when": "Mystery and atmosphere",
+  "layout": "Venetian-blind light stripes, case-file panels, typewriter notes",
+  "type": "Typewriter mono + condensed display",
+  "motion": "Flashlight cursor reveal on one section",
+  "avoid": "Explaining the mystery in the hero"
+ },
+ {
+  "name": "Solarpunk Garden",
+  "tags": "climate,nonprofit,food",
+  "when": "Hopeful futures, plants + tech",
+  "layout": "Leaf greens, sun yellows, arch windows, community photos",
+  "type": "Warm serif + friendly sans",
+  "motion": "Vines grow along section edges",
+  "avoid": "Dystopian dark mode, guilt copy"
+ },
+ {
+  "name": "Pixel Arcade",
+  "tags": "game,dev-tool,event",
+  "when": "Retro play, modern performance",
+  "layout": "Pixel borders, sprite icons, high-score tables",
+  "type": "Pixel display for headings only, readable sans body",
+  "motion": "8-bit steps, blinking 'press start'",
+  "avoid": "Pixel body text nobody can read"
+ },
+ {
+  "name": "Atelier Tailor",
+  "tags": "fashion,luxury,local",
+  "when": "Made-to-measure craft",
+  "layout": "Measuring-tape rules, fabric swatches, appointment-first layout",
+  "type": "Refined serif, letterspaced labels",
+  "motion": "Stitch line draws along seams",
+  "avoid": "Fast-fashion urgency tactics"
+ },
+ {
+  "name": "Observatory",
+  "tags": "science,education,ai",
+  "when": "Wonder with rigour",
+  "layout": "Star charts, coordinate grids, instrument-panel data",
+  "type": "Serif display + mono data",
+  "motion": "Slow star drift, telescope pan on scroll",
+  "avoid": "Astrology purple and crystals"
+ },
+ {
+  "name": "Bakery Morning",
+  "tags": "food,local,ecommerce",
+  "when": "Warmth you can smell",
+  "layout": "Cream + crust browns, today's list, big crumb photography",
+  "type": "Soft serif display, handwritten specials",
+  "motion": "Steam wisps (CSS, subtle), timer for next batch",
+  "avoid": "Cold minimal café template"
+ },
+ {
+  "name": "Law of the Sea",
+  "tags": "travel,nonprofit,media",
+  "when": "Maritime heritage",
+  "layout": "Nautical charts, rope rules, signal-flag accents, port index",
+  "type": "Engraved serif + mono coordinates",
+  "motion": "Tide line moves with scroll progress",
+  "avoid": "Beach-stock-photo hero"
+ },
+ {
+  "name": "Glasshouse",
+  "tags": "architecture,wellness,product",
+  "when": "Light through structure",
+  "layout": "Pale green-white, thin frames, plants against grids",
+  "type": "Light grotesque, airy spacing",
+  "motion": "Light shifts across panels over time",
+  "avoid": "Heavy dark sections"
+ },
+ {
+  "name": "Zine Riot",
+  "tags": "music,media,nonprofit",
+  "when": "DIY energy, photocopied truth",
+  "layout": "Cut-and-paste collage, ransom type sizes, tape and staples",
+  "type": "Mixed faces on purpose, marker annotations",
+  "motion": "Jitter on hover, sticker slap-in",
+  "avoid": "Grid perfection; also unreadable chaos"
+ },
+ {
+  "name": "Precision Instrument",
+  "tags": "hardware,health,dev-tool",
+  "when": "Engineering you can trust",
+  "layout": "Dial/readout motifs, tolerance tables, calibration marks",
+  "type": "Grotesque + mono, tabular everything",
+  "motion": "Needle settles; values tick to real numbers",
+  "avoid": "Lifestyle imagery over specs"
+ },
+ {
+  "name": "Desert Modern",
+  "tags": "hospitality,architecture,product",
+  "when": "Heat, stone, shadow",
+  "layout": "Sand and clay tones, arch shadows, huge sun disc motif",
+  "type": "Warm grotesque, wide tracking",
+  "motion": "Shadow angles shift on scroll",
+  "avoid": "Tropical teal-and-pink"
+ },
+ {
+  "name": "Library Reading Room",
+  "tags": "book,education,media",
+  "when": "Quiet depth, long reading",
+  "layout": "Narrow measure, footnotes, chapter numerals, green-shade accent",
+  "type": "Book serif body 19px+, small caps headings",
+  "motion": "Page-turn reveals between chapters",
+  "avoid": "Popups, autoplay, infinite feeds"
+ }
+]

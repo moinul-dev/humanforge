@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HumanForge — Anti-AI-Look Design Intelligence</title>
+<meta name="description" content="42 design directions, 64 palettes, 44 type pairings and an AI-look detector CLI. Make AI-built websites read human-made.">
+<link rel="canonical" href="https://humanforge.moinulstudio.xyz/">
+<meta property="og:title" content="HumanForge — Anti-AI-Look Design Intelligence">
+<meta property="og:description" content="Your AI builds websites that all look the same. This fixes that.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf6ee;--ink:#1c1917;--accent:#b3402a;--muted:#78716c;--line:#d8cfc0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font-family:'Source Sans 3',sans-serif;font-size:18px;line-height:1.55}
+.masthead{border-bottom:3px double var(--ink);padding:16px 6vw;display:flex;
+justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;
+font-size:13px;letter-spacing:.12em}
+.masthead a{color:var(--ink);text-decoration:none}
+.masthead a:hover{color:var(--accent)}
+main{padding:7vh 6vw 4vh;max-width:1200px}
+.kicker{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.18em;color:var(--accent)}
+h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(46px,9vw,118px);
+line-height:.94;margin:.15em 0}
+h1 em{color:var(--accent)}
+.lede{max-width:36em;font-size:21px}
+.byline{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--muted)}
+.cta{display:inline-block;margin-top:18px;background:var(--ink);color:var(--paper);
+padding:14px 26px;text-decoration:none;font-weight:600}
+.cta:hover{background:var(--accent)}
+.ghost{display:inline-block;margin:18px 0 0 14px;color:var(--accent);font-weight:600}
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:6vh 6vw 0;max-width:1200px}
+.numbers div{padding:22px 18px;border-left:1px solid var(--line)}
+.numbers div:first-child{border-left:none}
+.numbers b{font-family:'Playfair Display',serif;font-size:44px;display:block}
+.numbers span{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--muted)}
+section{padding:5vh 6vw;max-width:1200px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(30px,5vw,52px);margin:.2em 0}
+.index{border-top:1px solid var(--line);display:grid;grid-template-columns:64px 1fr 2fr;
+gap:18px;padding:18px 0}
+.index .n{font-family:'IBM Plex Mono',monospace;color:var(--accent)}
+textarea{width:100%;min-height:170px;background:#fffdf8;border:1px solid var(--ink);
+padding:14px;font-family:'IBM Plex Mono',monospace;font-size:14px}
+button{background:var(--accent);color:#fff;border:none;padding:13px 24px;
+font-size:16px;font-weight:600;cursor:pointer;margin-top:12px}
+#result{margin-top:20px}
+.score{font-family:'Playfair Display',serif;font-size:64px;font-weight:900}
+.finding{border-top:1px solid var(--line);padding:10px 0}
+.finding b{color:var(--accent);font-family:'IBM Plex Mono',monospace;font-size:14px}
+pre{background:var(--ink);color:#f5efe2;padding:20px;overflow-x:auto;
+font-family:'IBM Plex Mono',monospace;font-size:14px;line-height:1.6}
+footer{border-top:3px double var(--ink);margin:4vh 6vw 0;padding:22px 0 40px;
+font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--muted);max-width:1200px}
+@media(max-width:640px){.index{grid-template-columns:44px 1fr}.index span:last-child{grid-column:2}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <span>HUMANFORGE — ISSUE 01</span>
+  <nav><a href="#detector">DETECTOR</a> · <a href="#catalog">CATALOG</a> ·
+  <a href="https://github.com/moinul-dev/humanforge">GITHUB ↗</a></nav>
+</header>
+<main>
+  <p class="kicker">ANTI-AI-LOOK DESIGN INTELLIGENCE</p>
+  <h1>Your AI builds websites that all look <em>the same.</em></h1>
+  <p class="lede">The gradient you have seen a thousand times. Inter everywhere. Six identical
+  cards with emoji icons. A headline made entirely of buzzwords.
+  HumanForge gives your coding agent 42 committed design directions, 64
+  palettes with a point of view, 44 type pairings — and a detector that
+  scores the result before it ships.</p>
+  <p class="byline">BY MOINUL ISLAM · NOAKHALI, BANGLADESH · MIT LICENCE · ZERO DEPENDENCIES</p>
+  <a class="cta" href="https://github.com/moinul-dev/humanforge">Get it on GitHub →</a>
+  <a class="ghost" href="#detector">Try the detector ↓</a>
+</main>
+<div class="numbers">
+  <div><b>42</b><span>DESIGN DIRECTIONS</span></div>
+  <div><b>64</b><span>PALETTES</span></div>
+  <div><b>44</b><span>TYPE PAIRINGS</span></div>
+  <div><b>17</b><span>DETECTOR RULES</span></div>
+  <div><b>24→100</b><span>EXAMPLE PAGE SCORE</span></div>
+</div>
+<section id="catalog">
+  <p class="kicker">THE CATALOG</p>
+  <h2>Commit to one direction.</h2>
+  <div class="index"><span class="n">01</span><strong>Editorial Broadsheet</strong>
+    <span>Newspaper grid, rules, drop caps. For people with real words.</span></div>
+  <div class="index"><span class="n">02</span><strong>Swiss Poster</strong>
+    <span>Type bleeding off the edge, one red block, zero decoration.</span></div>
+  <div class="index"><span class="n">03</span><strong>Darkroom</strong>
+    <span>Near-black canvas; the photographs are the interface.</span></div>
+  <div class="index"><span class="n">04</span><strong>Neo-Bank Ledger</strong>
+    <span>Tabular numbers and ledger rows. Money, precisely.</span></div>
+  <div class="index"><span class="n">05</span><strong>Japanese Ma</strong>
+    <span>Seventy percent empty space. Calm is the selling point.</span></div>
+  <div class="index"><span class="n">…</span><strong>37 more</strong>
+    <span>Zine Riot to Legal Gravitas, each with layout, type, motion — and what to avoid.</span></div>
+</section>
+<section id="detector">
+  <p class="kicker">THE DETECTOR</p>
+  <h2>How AI does your page look?</h2>
+  <p>Paste any page's HTML. The detector runs in your browser; nothing is uploaded.</p>
+  <textarea id="src" placeholder="Paste HTML here…"></textarea>
+  <button id="run">Audit this page</button>
+  <div id="result"></div>
+</section>
+<section>
+  <p class="kicker">INSTALL</p>
+  <h2>Thirty seconds.</h2>
+  <pre>git clone https://github.com/moinul-dev/humanforge
+cd humanforge
+python -m humanforge audit examples/ai-look.html   # 24/100
+python -m humanforge audit examples/human.html     # 100/100
+python -m humanforge recipe editorial</pre>
+  <p>Or copy <code>skills/humanforge/</code> into Claude Code, Codex or Cursor
+  and let the agent design like it means it.</p>
+</section>
+<footer>HUMANFORGE · BUILT IN NOAKHALI, BANGLADESH · <a href="https://moinulstudio.xyz">MOINUL STUDIO</a> · NO STAR PROMISES, JUST A SYSTEM</footer>
+<script>
+const WORDS=["elevate","seamless","unlock","supercharge","revolutionize","cutting-edge","game-changer","next-level","empower","leverage","delve","lorem ipsum","all-in-one solution","harness the power"];
+function audit(src){
+  const low=src.toLowerCase(), out=[]; let penalty=0;
+  const add=(p,rule,detail,fix)=>{penalty+=p;out.push({p,rule,detail,fix})};
+  const count=(re)=>(low.match(re)||[]).length;
+  const grads=count(/linear-gradient|radial-gradient|bg-gradient/g);
+  if(grads>=3)add(8,"gradient-overuse",grads+" gradients","Cut to one deliberate gradient; make the rest flat.");
+  if(/(purple|violet|indigo).{0,40}(blue|cyan)|#(6366f1|8b5cf6|a855f7).{0,40}#(3b82f6|06b6d4)/s.test(low))
+    add(14,"purple-blue-gradient","the #1 AI-design fingerprint","Choose a palette with a point of view.");
+  const emoji=(src.match(/[\u{1F300}-\u{1FAFF}\u2728\u26A1]/gu)||[]).length;
+  if(emoji>=3)add(emoji>=6?12:7,"emoji-icons",emoji+" emoji in the UI","Use one real icon set, or typographic marks.");
+  const hits=WORDS.filter(w=>low.includes(w));
+  if(hits.length>=2)add(hits.length>=4?14:8,"generic-ai-copy",hits.slice(0,5).join(", "),"Write what it literally does, with a concrete number.");
+  else if(hits.length===1)add(4,"generic-ai-copy",hits[0],"Replace it with a concrete claim.");
+  if(/font-family:\s*['"]?inter/.test(low)&&!/serif|mono/.test(low))
+    add(8,"default-inter-only","Inter everywhere, no display face","Pair a characterful display face with a quiet text face.");
+  if(count(/text-center|text-align:\s*center/g)>=8)
+    add(7,"everything-centred","nearly every block centre-aligned","Left-align body copy; asymmetry reads designed.");
+  if(src.includes("✨"))add(5,"sparkle-icon","the ✨ motif","The universal 'AI made this' sticker. Remove it.");
+  const classes=[...src.matchAll(/class="([^"]+)"/g)].map(m=>m[1]);
+  const freq={};classes.forEach(c=>freq[c]=(freq[c]||0)+1);
+  const rep=Object.entries(freq).find(([c,n])=>n>=5&&c.length>3);
+  if(rep)add(12,"identical-cards","same markup repeated "+rep[1]+"×","Vary sizes (bento) or drop cards for a list.");
+  if(count(/rounded-3xl|rounded-2xl/g)>=8)add(7,"everything-rounded","big uniform radius everywhere","Radius is a hierarchy, not a default.");
+  if(count(/backdrop-blur|glass/g)>=3)add(7,"glassmorphism-overuse","frosted glass on multiple surfaces","Glass works once.");
+  const score=Math.max(0,100-penalty);
+  return {score,out:out.sort((a,b)=>b.p-a.p)};
+}
+document.getElementById("run").onclick=()=>{
+  const src=document.getElementById("src").value;
+  const r=document.getElementById("result");
+  if(!src.trim()){r.innerHTML="<p>Paste some HTML first.</p>";return;}
+  const {score,out}=audit(src);
+  const verdict=score>=85?"Reads human-made. Ship it.":score>=70?"Mostly human. A few tells to sand off.":
+    score>=50?"Mixed. A designer would spot the AI in seconds.":score>=30?"Strong AI-template smell.":
+    "Textbook AI template. Start from a direction, not a prompt.";
+  r.innerHTML=`<div class="score">${score}/100</div><p>${verdict}</p>`+
+    out.map(f=>`<div class="finding"><b>-${f.p} ${f.rule}</b> — ${f.detail}<br><em>Fix:</em> ${f.fix}</div>`).join("");
+};
+</script>
+</body>
+</html>

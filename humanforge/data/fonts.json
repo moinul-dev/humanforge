@@ -1,0 +1,266 @@
+[
+ {
+  "name": "Broadsheet",
+  "display": "Playfair Display",
+  "text": "Source Sans 3",
+  "note": "Newspaper authority"
+ },
+ {
+  "name": "Swiss Army",
+  "display": "Archivo",
+  "text": "Archivo",
+  "note": "One family, weight does the work"
+ },
+ {
+  "name": "Warm Studio",
+  "display": "Fraunces",
+  "text": "Work Sans",
+  "note": "Soft serif, friendly sans"
+ },
+ {
+  "name": "Terminal",
+  "display": "Space Grotesk",
+  "text": "IBM Plex Mono",
+  "note": "Tech with a pulse"
+ },
+ {
+  "name": "Deco Hotel",
+  "display": "Cinzel",
+  "text": "Cormorant Garamond",
+  "note": "Glamour, use sparingly"
+ },
+ {
+  "name": "Field Notes",
+  "display": "Caveat",
+  "text": "Public Sans",
+  "note": "Handwriting accents only"
+ },
+ {
+  "name": "Ledger",
+  "display": "Inter Tight",
+  "text": "IBM Plex Mono",
+  "note": "Fintech precision (tabular nums)"
+ },
+ {
+  "name": "Clinic",
+  "display": "Nunito Sans",
+  "text": "Nunito Sans",
+  "note": "Rounded, reassuring"
+ },
+ {
+  "name": "Market",
+  "display": "Archivo Black",
+  "text": "Archivo",
+  "note": "Chunky prices and headlines"
+ },
+ {
+  "name": "Gallery",
+  "display": "Helvetica Now",
+  "text": "Helvetica Now",
+  "note": "Or Inter; invisibility as style"
+ },
+ {
+  "name": "Y2K",
+  "display": "Unbounded",
+  "text": "Space Mono",
+  "note": "Chrome-era bubble + techno"
+ },
+ {
+  "name": "Nordic",
+  "display": "Libre Caslon Text",
+  "text": "Inter",
+  "note": "Cabin warmth, office clarity"
+ },
+ {
+  "name": "Newsroom",
+  "display": "Newsreader",
+  "text": "Archivo",
+  "note": "Charts + serif headlines"
+ },
+ {
+  "name": "Fashion",
+  "display": "Bodoni Moda",
+  "text": "Archivo",
+  "note": "Didone drama, tiny labels"
+ },
+ {
+  "name": "Manual",
+  "display": "Oswald",
+  "text": "IBM Plex Mono",
+  "note": "Condensed instructions"
+ },
+ {
+  "name": "Postcard",
+  "display": "DM Serif Display",
+  "text": "Caveat",
+  "note": "Retro place branding"
+ },
+ {
+  "name": "Jazz Club",
+  "display": "Cormorant Garamond",
+  "text": "Jost",
+  "note": "Italic elegance + geometric caps"
+ },
+ {
+  "name": "Notebook",
+  "display": "Baloo 2",
+  "text": "Nunito",
+  "note": "Kids learning, big and kind"
+ },
+ {
+  "name": "Gravitas",
+  "display": "EB Garamond",
+  "text": "EB Garamond",
+  "note": "Law-firm stillness"
+ },
+ {
+  "name": "Drop",
+  "display": "Anton",
+  "text": "Space Mono",
+  "note": "Streetwear heat"
+ },
+ {
+  "name": "Apothecary",
+  "display": "IM Fell English",
+  "text": "Spectral",
+  "note": "Letterpress botanical"
+ },
+ {
+  "name": "Mission",
+  "display": "Archivo Expanded",
+  "text": "JetBrains Mono",
+  "note": "Telemetry and patches"
+ },
+ {
+  "name": "Civic",
+  "display": "Public Sans",
+  "text": "Public Sans",
+  "note": "Accessible by default"
+ },
+ {
+  "name": "Record Store",
+  "display": "Archivo",
+  "text": "Caveat",
+  "note": "Staff-pick handwriting"
+ },
+ {
+  "name": "Blueprint",
+  "display": "Archivo Light",
+  "text": "IBM Plex Mono",
+  "note": "Architecture labels"
+ },
+ {
+  "name": "Toybox",
+  "display": "Fredoka",
+  "text": "Nunito",
+  "note": "Chunky joy"
+ },
+ {
+  "name": "Noir",
+  "display": "Special Elite",
+  "text": "Oswald",
+  "note": "Typewriter case files"
+ },
+ {
+  "name": "Solarpunk",
+  "display": "Fraunces",
+  "text": "Public Sans",
+  "note": "Hopeful and warm"
+ },
+ {
+  "name": "Arcade",
+  "display": "Press Start 2P",
+  "text": "Inter",
+  "note": "Pixel headings ONLY"
+ },
+ {
+  "name": "Atelier",
+  "display": "Cormorant",
+  "text": "Jost",
+  "note": "Tailored refinement"
+ },
+ {
+  "name": "Observatory",
+  "display": "Spectral",
+  "text": "JetBrains Mono",
+  "note": "Wonder + data"
+ },
+ {
+  "name": "Bakery",
+  "display": "DM Serif Text",
+  "text": "Work Sans",
+  "note": "Morning warmth"
+ },
+ {
+  "name": "Maritime",
+  "display": "IM Fell English SC",
+  "text": "IBM Plex Mono",
+  "note": "Charts and coordinates"
+ },
+ {
+  "name": "Glasshouse",
+  "display": "Jost",
+  "text": "Jost",
+  "note": "Light geometric air"
+ },
+ {
+  "name": "Zine",
+  "display": "Archivo Black",
+  "text": "Special Elite",
+  "note": "Cut-and-paste clash"
+ },
+ {
+  "name": "Instrument",
+  "display": "Inter Tight",
+  "text": "JetBrains Mono",
+  "note": "Readouts and tolerances"
+ },
+ {
+  "name": "Desert",
+  "display": "Archivo",
+  "text": "Archivo",
+  "note": "Wide tracking, warm weights"
+ },
+ {
+  "name": "Reading Room",
+  "display": "Source Serif 4",
+  "text": "Source Sans 3",
+  "note": "Long-form comfort"
+ },
+ {
+  "name": "Bengali Editorial",
+  "display": "Noto Serif Bengali",
+  "text": "Hind Siliguri",
+  "note": "Bangla-first publishing"
+ },
+ {
+  "name": "Bengali Modern",
+  "display": "Baloo Da 2",
+  "text": "Hind Siliguri",
+  "note": "Friendly Bangla product UI"
+ },
+ {
+  "name": "Arabic Elegant",
+  "display": "Amiri",
+  "text": "IBM Plex Sans Arabic",
+  "note": "RTL editorial"
+ },
+ {
+  "name": "Devanagari Bold",
+  "display": "Tiro Devanagari Hindi",
+  "text": "Mukta",
+  "note": "Hindi editorial"
+ },
+ {
+  "name": "Mono Everything",
+  "display": "JetBrains Mono",
+  "text": "JetBrains Mono",
+  "note": "Brutalist dev honesty"
+ },
+ {
+  "name": "Variable Play",
+  "display": "Fraunces",
+  "text": "Space Grotesk",
+  "note": "Optical sizes + tech sans"
+ }
+]

@@ -1,0 +1,578 @@
+[
+ {
+  "name": "Ink & Paper Light",
+  "paper": "#f8f6f1",
+  "ink": "#3b2f16",
+  "accent": "#a2b620",
+  "muted": "#87795f",
+  "line": "#dbd4c7",
+  "mood": "light"
+ },
+ {
+  "name": "Ink & Paper Warm",
+  "paper": "#f2ede3",
+  "ink": "#4a3b1c",
+  "accent": "#a2b620",
+  "muted": "#87795f",
+  "line": "#dbd4c7",
+  "mood": "warm"
+ },
+ {
+  "name": "Ink & Paper Dark",
+  "paper": "#221c11",
+  "ink": "#eee5d3",
+  "accent": "#d0e25a",
+  "muted": "#afa48d",
+  "line": "#564c38",
+  "mood": "dark"
+ },
+ {
+  "name": "Ink & Paper Bold",
+  "paper": "#b49a64",
+  "ink": "#fbf8f4",
+  "accent": "#d0e25a",
+  "muted": "#afa48d",
+  "line": "#564c38",
+  "mood": "bold"
+ },
+ {
+  "name": "Forest Floor Light",
+  "paper": "#f2f8f3",
+  "ink": "#183a1d",
+  "accent": "#23b37e",
+  "muted": "#608567",
+  "line": "#c8dacb",
+  "mood": "light"
+ },
+ {
+  "name": "Forest Floor Warm",
+  "paper": "#e4f1e6",
+  "ink": "#1e4825",
+  "accent": "#23b37e",
+  "muted": "#608567",
+  "line": "#c8dacb",
+  "mood": "warm"
+ },
+ {
+  "name": "Forest Floor Dark",
+  "paper": "#112214",
+  "ink": "#d4edd8",
+  "accent": "#5ddfaf",
+  "muted": "#8fae94",
+  "line": "#3a553e",
+  "mood": "dark"
+ },
+ {
+  "name": "Forest Floor Bold",
+  "paper": "#68b174",
+  "ink": "#f4fbf5",
+  "accent": "#5ddfaf",
+  "muted": "#8fae94",
+  "line": "#3a553e",
+  "mood": "bold"
+ },
+ {
+  "name": "Clay Kiln Light",
+  "paper": "#f9f3f0",
+  "ink": "#3f2012",
+  "accent": "#c19915",
+  "muted": "#8d6859",
+  "line": "#ddccc5",
+  "mood": "light"
+ },
+ {
+  "name": "Clay Kiln Warm",
+  "paper": "#f4e7e1",
+  "ink": "#4f2817",
+  "accent": "#c19915",
+  "muted": "#8d6859",
+  "line": "#ddccc5",
+  "mood": "warm"
+ },
+ {
+  "name": "Clay Kiln Dark",
+  "paper": "#25150e",
+  "ink": "#f1dad0",
+  "accent": "#ecc751",
+  "muted": "#b49588",
+  "line": "#5b4034",
+  "mood": "dark"
+ },
+ {
+  "name": "Clay Kiln Bold",
+  "paper": "#c07859",
+  "ink": "#fcf6f3",
+  "accent": "#ecc751",
+  "muted": "#b49588",
+  "line": "#5b4034",
+  "mood": "bold"
+ },
+ {
+  "name": "Deep Sea Light",
+  "paper": "#f0f6f9",
+  "ink": "#122d3f",
+  "accent": "#1529c1",
+  "muted": "#59778d",
+  "line": "#c5d3dd",
+  "mood": "light"
+ },
+ {
+  "name": "Deep Sea Warm",
+  "paper": "#e1ecf4",
+  "ink": "#17384f",
+  "accent": "#1529c1",
+  "muted": "#59778d",
+  "line": "#c5d3dd",
+  "mood": "warm"
+ },
+ {
+  "name": "Deep Sea Dark",
+  "paper": "#0e1b25",
+  "ink": "#d0e3f1",
+  "accent": "#5163ec",
+  "muted": "#88a2b4",
+  "line": "#344b5b",
+  "mood": "dark"
+ },
+ {
+  "name": "Deep Sea Bold",
+  "paper": "#5995c0",
+  "ink": "#f3f8fc",
+  "accent": "#5163ec",
+  "muted": "#88a2b4",
+  "line": "#344b5b",
+  "mood": "bold"
+ },
+ {
+  "name": "Marigold Light",
+  "paper": "#f9f7f0",
+  "ink": "#413310",
+  "accent": "#a8c610",
+  "muted": "#9e8448",
+  "line": "#e6d9bc",
+  "mood": "light"
+ },
+ {
+  "name": "Marigold Warm",
+  "paper": "#f4eee1",
+  "ink": "#523f14",
+  "accent": "#a8c610",
+  "muted": "#9e8448",
+  "line": "#e6d9bc",
+  "mood": "warm"
+ },
+ {
+  "name": "Marigold Dark",
+  "paper": "#251e0e",
+  "ink": "#f3e8ce",
+  "accent": "#d5f04c",
+  "muted": "#c2ad7a",
+  "line": "#685427",
+  "mood": "dark"
+ },
+ {
+  "name": "Marigold Bold",
+  "paper": "#c0a159",
+  "ink": "#fcf9f3",
+  "accent": "#d5f04c",
+  "muted": "#c2ad7a",
+  "line": "#685427",
+  "mood": "bold"
+ },
+ {
+  "name": "Oxblood Light",
+  "paper": "#f9f0f2",
+  "ink": "#3f121a",
+  "accent": "#c14915",
+  "muted": "#8d5962",
+  "line": "#ddc5c9",
+  "mood": "light"
+ },
+ {
+  "name": "Oxblood Warm",
+  "paper": "#f4e1e4",
+  "ink": "#4f1720",
+  "accent": "#c14915",
+  "muted": "#8d5962",
+  "line": "#ddc5c9",
+  "mood": "warm"
+ },
+ {
+  "name": "Oxblood Dark",
+  "paper": "#250e12",
+  "ink": "#f1d0d5",
+  "accent": "#ec7f51",
+  "muted": "#b48890",
+  "line": "#5b343b",
+  "mood": "dark"
+ },
+ {
+  "name": "Oxblood Bold",
+  "paper": "#c0596a",
+  "ink": "#fcf3f5",
+  "accent": "#ec7f51",
+  "muted": "#b48890",
+  "line": "#5b343b",
+  "mood": "bold"
+ },
+ {
+  "name": "Slate Quarry Light",
+  "paper": "#f4f5f6",
+  "ink": "#202732",
+  "accent": "#3e399d",
+  "muted": "#6c727a",
+  "line": "#ced1d4",
+  "mood": "light"
+ },
+ {
+  "name": "Slate Quarry Warm",
+  "paper": "#e8eaed",
+  "ink": "#28313e",
+  "accent": "#3e399d",
+  "muted": "#6c727a",
+  "line": "#ced1d4",
+  "mood": "warm"
+ },
+ {
+  "name": "Slate Quarry Dark",
+  "paper": "#16191d",
+  "ink": "#dadfe7",
+  "accent": "#7571cc",
+  "muted": "#989da4",
+  "line": "#42474d",
+  "mood": "dark"
+ },
+ {
+  "name": "Slate Quarry Bold",
+  "paper": "#7e8a9a",
+  "ink": "#f6f7f9",
+  "accent": "#7571cc",
+  "muted": "#989da4",
+  "line": "#42474d",
+  "mood": "bold"
+ },
+ {
+  "name": "Moss Stone Light",
+  "paper": "#f4f8f2",
+  "ink": "#263819",
+  "accent": "#28af2e",
+  "muted": "#708363",
+  "line": "#d0d9c9",
+  "mood": "light"
+ },
+ {
+  "name": "Moss Stone Warm",
+  "paper": "#eaf0e5",
+  "ink": "#304620",
+  "accent": "#28af2e",
+  "muted": "#708363",
+  "line": "#d0d9c9",
+  "mood": "warm"
+ },
+ {
+  "name": "Moss Stone Dark",
+  "paper": "#182112",
+  "ink": "#deecd5",
+  "accent": "#61db67",
+  "muted": "#9cac91",
+  "line": "#45533b",
+  "mood": "dark"
+ },
+ {
+  "name": "Moss Stone Bold",
+  "paper": "#87ac6c",
+  "ink": "#f7faf4",
+  "accent": "#61db67",
+  "muted": "#9cac91",
+  "line": "#45533b",
+  "mood": "bold"
+ },
+ {
+  "name": "Plum Dusk Light",
+  "paper": "#f6f2f8",
+  "ink": "#311839",
+  "accent": "#b12593",
+  "muted": "#7b6284",
+  "line": "#d5c9d9",
+  "mood": "light"
+ },
+ {
+  "name": "Plum Dusk Warm",
+  "paper": "#eee4f1",
+  "ink": "#3d1f47",
+  "accent": "#b12593",
+  "muted": "#7b6284",
+  "line": "#d5c9d9",
+  "mood": "warm"
+ },
+ {
+  "name": "Plum Dusk Dark",
+  "paper": "#1d1221",
+  "ink": "#e7d4ed",
+  "accent": "#dd5fc2",
+  "muted": "#a590ad",
+  "line": "#4e3b54",
+  "mood": "dark"
+ },
+ {
+  "name": "Plum Dusk Bold",
+  "paper": "#9d6aaf",
+  "ink": "#f9f4fa",
+  "accent": "#dd5fc2",
+  "muted": "#a590ad",
+  "line": "#4e3b54",
+  "mood": "bold"
+ },
+ {
+  "name": "Copper Wire Light",
+  "paper": "#f9f4f0",
+  "ink": "#412510",
+  "accent": "#c6b110",
+  "muted": "#926d53",
+  "line": "#e0cfc2",
+  "mood": "light"
+ },
+ {
+  "name": "Copper Wire Warm",
+  "paper": "#f4e9e1",
+  "ink": "#522e14",
+  "accent": "#c6b110",
+  "muted": "#926d53",
+  "line": "#e0cfc2",
+  "mood": "warm"
+ },
+ {
+  "name": "Copper Wire Dark",
+  "paper": "#25180e",
+  "ink": "#f3ddce",
+  "accent": "#f0dd4c",
+  "muted": "#b99a83",
+  "line": "#5f4330",
+  "mood": "dark"
+ },
+ {
+  "name": "Copper Wire Bold",
+  "paper": "#c08459",
+  "ink": "#fcf7f3",
+  "accent": "#f0dd4c",
+  "muted": "#b99a83",
+  "line": "#5f4330",
+  "mood": "bold"
+ },
+ {
+  "name": "Teal Glass Light",
+  "paper": "#f1f9f8",
+  "ink": "#143d3a",
+  "accent": "#1b7ebb",
+  "muted": "#5c8a86",
+  "line": "#c6dcda",
+  "mood": "light"
+ },
+ {
+  "name": "Teal Glass Warm",
+  "paper": "#e2f3f1",
+  "ink": "#194d48",
+  "accent": "#1b7ebb",
+  "muted": "#5c8a86",
+  "line": "#c6dcda",
+  "mood": "warm"
+ },
+ {
+  "name": "Teal Glass Dark",
+  "paper": "#0f2422",
+  "ink": "#d1f0ed",
+  "accent": "#55afe7",
+  "muted": "#8bb1ae",
+  "line": "#365956",
+  "mood": "dark"
+ },
+ {
+  "name": "Teal Glass Bold",
+  "paper": "#5ebab2",
+  "ink": "#f4fbfb",
+  "accent": "#55afe7",
+  "muted": "#8bb1ae",
+  "line": "#365956",
+  "mood": "bold"
+ },
+ {
+  "name": "Sand Dune Light",
+  "paper": "#f9f6f1",
+  "ink": "#3d2d14",
+  "accent": "#b1bb1b",
+  "muted": "#8a775c",
+  "line": "#dcd3c6",
+  "mood": "light"
+ },
+ {
+  "name": "Sand Dune Warm",
+  "paper": "#f3ece2",
+  "ink": "#4d3819",
+  "accent": "#b1bb1b",
+  "muted": "#8a775c",
+  "line": "#dcd3c6",
+  "mood": "warm"
+ },
+ {
+  "name": "Sand Dune Dark",
+  "paper": "#241c0f",
+  "ink": "#f0e3d1",
+  "accent": "#dde755",
+  "muted": "#b1a28b",
+  "line": "#594b36",
+  "mood": "dark"
+ },
+ {
+  "name": "Sand Dune Bold",
+  "paper": "#ba955e",
+  "ink": "#fbf8f4",
+  "accent": "#dde755",
+  "muted": "#b1a28b",
+  "line": "#594b36",
+  "mood": "bold"
+ },
+ {
+  "name": "Midnight Ink Light",
+  "paper": "#f1f2f8",
+  "ink": "#161d3b",
+  "accent": "#4d20b6",
+  "muted": "#5f6587",
+  "line": "#c7cbdb",
+  "mood": "light"
+ },
+ {
+  "name": "Midnight Ink Warm",
+  "paper": "#e3e6f2",
+  "ink": "#1c244a",
+  "accent": "#4d20b6",
+  "muted": "#5f6587",
+  "line": "#c7cbdb",
+  "mood": "warm"
+ },
+ {
+  "name": "Midnight Ink Dark",
+  "paper": "#111422",
+  "ink": "#d3d7ee",
+  "accent": "#835ae2",
+  "muted": "#8d93af",
+  "line": "#383d56",
+  "mood": "dark"
+ },
+ {
+  "name": "Midnight Ink Bold",
+  "paper": "#6471b4",
+  "ink": "#f4f5fb",
+  "accent": "#835ae2",
+  "muted": "#8d93af",
+  "line": "#383d56",
+  "mood": "bold"
+ },
+ {
+  "name": "Rosewood Light",
+  "paper": "#f8f1f4",
+  "ink": "#3b1626",
+  "accent": "#b62820",
+  "muted": "#875f6f",
+  "line": "#dbc7cf",
+  "mood": "light"
+ },
+ {
+  "name": "Rosewood Warm",
+  "paper": "#f2e3e9",
+  "ink": "#4a1c2f",
+  "accent": "#b62820",
+  "muted": "#875f6f",
+  "line": "#dbc7cf",
+  "mood": "warm"
+ },
+ {
+  "name": "Rosewood Dark",
+  "paper": "#221118",
+  "ink": "#eed3de",
+  "accent": "#e2615a",
+  "muted": "#af8d9b",
+  "line": "#563845",
+  "mood": "dark"
+ },
+ {
+  "name": "Rosewood Bold",
+  "paper": "#b46486",
+  "ink": "#fbf4f7",
+  "accent": "#e2615a",
+  "muted": "#af8d9b",
+  "line": "#563845",
+  "mood": "bold"
+ },
+ {
+  "name": "Olive Grove Light",
+  "paper": "#f7f8f2",
+  "ink": "#343a18",
+  "accent": "#58b323",
+  "muted": "#7f8560",
+  "line": "#d7dac8",
+  "mood": "light"
+ },
+ {
+  "name": "Olive Grove Warm",
+  "paper": "#eff1e4",
+  "ink": "#41481e",
+  "accent": "#58b323",
+  "muted": "#7f8560",
+  "line": "#d7dac8",
+  "mood": "warm"
+ },
+ {
+  "name": "Olive Grove Dark",
+  "paper": "#1f2211",
+  "ink": "#e9edd4",
+  "accent": "#8ddf5d",
+  "muted": "#a8ae8f",
+  "line": "#51553a",
+  "mood": "dark"
+ },
+ {
+  "name": "Olive Grove Bold",
+  "paper": "#a5b168",
+  "ink": "#f9fbf4",
+  "accent": "#8ddf5d",
+  "muted": "#a8ae8f",
+  "line": "#51553a",
+  "mood": "bold"
+ },
+ {
+  "name": "Signal Red Light",
+  "paper": "#f9f1f0",
+  "ink": "#411410",
+  "accent": "#c67110",
+  "muted": "#9b504b",
+  "line": "#e4c0be",
+  "mood": "light"
+ },
+ {
+  "name": "Signal Red Warm",
+  "paper": "#f4e3e1",
+  "ink": "#521814",
+  "accent": "#c67110",
+  "muted": "#9b504b",
+  "line": "#e4c0be",
+  "mood": "warm"
+ },
+ {
+  "name": "Signal Red Dark",
+  "paper": "#25100e",
+  "ink": "#f3d0ce",
+  "accent": "#f0a44c",
+  "muted": "#c0817c",
+  "line": "#652d29",
+  "mood": "dark"
+ },
+ {
+  "name": "Signal Red Bold",
+  "paper": "#c05f59",
+  "ink": "#fcf3f3",
+  "accent": "#f0a44c",
+  "muted": "#c0817c",
+  "line": "#652d29",
+  "mood": "bold"
+ }
+]

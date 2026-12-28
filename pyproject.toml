@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanforge"
+version = "0.1.0"
+description = "Anti-AI-look design intelligence: direction catalog, palettes, type pairings and an AI-look detector CLI"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Moinul Islam" }]
+keywords = ["design", "ui-ux", "agent-skills", "claude-code", "codex", "cursor"]
+
+[project.scripts]
+humanforge = "humanforge.cli:main"
+
+[tool.setuptools]
+packages = ["humanforge"]
+
+[tool.setuptools.package-data]
+humanforge = ["data/*.json"]

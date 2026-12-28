@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+<rect width="1280" height="400" fill="#faf6ee"/>
+<rect y="392" width="1280" height="8" fill="#1c1917"/>
+<text x="64" y="86" font-family="monospace" font-size="22" letter-spacing="6" fill="#b3402a">ANTI-AI-LOOK DESIGN INTELLIGENCE</text>
+<text x="60" y="225" font-family="Georgia,serif" font-size="118" font-weight="bold" fill="#1c1917">Human<tspan font-style="italic" fill="#b3402a">Forge</tspan></text>
+<text x="64" y="292" font-family="Georgia,serif" font-size="34" font-style="italic" fill="#44403c">Your AI builds websites that all look the same. This fixes that.</text>
+<text x="64" y="348" font-family="monospace" font-size="21" fill="#78716c">42 directions · 64 palettes · 44 type pairings · AI-look detector CLI</text>
+<text x="1120" y="120" font-family="Georgia,serif" font-size="90" fill="#b3402a">✦</text>
+</svg>
