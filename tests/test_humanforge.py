@@ -80,3 +80,44 @@ def test_cli_catalog_commands():
                              cwd=ROOT, capture_output=True, text=True)
         assert res.returncode == 0, (cmd, res.stderr)
         assert res.stdout.strip()
+
+
+# --- unittest discovery ---------------------------------------------------
+# CI may run `python -m unittest discover -s tests`, which only collects
+# unittest.TestCase subclasses — the plain test_* functions above are
+# pytest-style and were silently undiscovered (0 tests ran). Wrap each
+# function so both runners execute the same checks.
+import unittest
+
+
+class HumanForgeTests(unittest.TestCase):
+    def test_ai_example_scores_low(self):
+        test_ai_example_scores_low()
+
+    def test_human_example_scores_high(self):
+        test_human_example_scores_high()
+
+    def test_empty_page_no_crash(self):
+        test_empty_page_no_crash()
+
+    def test_report_json_shape(self):
+        test_report_json_shape()
+
+    def test_catalog_counts(self):
+        test_catalog_counts()
+
+    def test_catalog_filter_and_recipe(self):
+        test_catalog_filter_and_recipe()
+
+    def test_every_direction_complete(self):
+        test_every_direction_complete()
+
+    def test_cli_audit_exit_codes(self):
+        test_cli_audit_exit_codes()
+
+    def test_cli_catalog_commands(self):
+        test_cli_catalog_commands()
+
+
+if __name__ == "__main__":
+    unittest.main()
