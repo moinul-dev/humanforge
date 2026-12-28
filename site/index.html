@@ -11,6 +11,11 @@
 <meta property="og:title" content="HumanForge — Anti-AI-Look Design Intelligence">
 <meta property="og:description" content="Your AI builds websites that all look the same. This fixes that.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://humanforge.moinulstudio.xyz/">
+<meta property="og:image" content="https://humanforge.moinulstudio.xyz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f1ea">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"HumanForge","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://humanforge.moinulstudio.xyz/","codeRepository":"https://github.com/moinul-dev/humanforge"}</script>
 <link rel="icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -128,9 +133,10 @@ footer a{color:var(--red)}
   <p class="kicker">THE DETECTOR</p>
   <h2>How AI does your page look?</h2>
   <p>Paste any page's HTML. The detector runs in your browser; nothing is uploaded.</p>
-  <textarea id="src" placeholder="Paste HTML here…"></textarea>
+  <label for="src">Page HTML to audit</label>
+  <textarea id="src" placeholder="Paste HTML here…" aria-describedby="result"></textarea>
   <button id="run">Audit this page</button>
-  <div id="result"></div>
+  <div id="result" role="status" aria-live="polite"></div>
 </section>
 <section>
   <p class="kicker">INSTALL</p>
@@ -143,7 +149,7 @@ python -m humanforge recipe editorial</pre>
   <p>Or copy <code>skills/humanforge/</code> into Claude Code, Codex or Cursor
   and let the agent design like it means it.</p>
 </section>
-<footer>HUMANFORGE · BUILT IN NOAKHALI, BANGLADESH · <a href="https://moinulstudio.xyz">MOINUL STUDIO</a> · NO STAR PROMISES, JUST A SYSTEM</footer>
+<footer>HUMANFORGE · BUILT IN NOAKHALI, BANGLADESH · <a href="https://moinulstudio.xyz">MOINUL STUDIO</a> · NO STAR PROMISES, JUST A SYSTEM · PRIVACY: NO TRACKING, NO COOKIES; DETECTOR RUNS IN YOUR BROWSER · <a href="mailto:hello@moinulstudio.xyz">HELLO@MOINULSTUDIO.XYZ</a></footer>
 <script>
 const WORDS=["elevate","seamless","unlock","supercharge","revolutionize","cutting-edge","game-changer","next-level","empower","leverage","delve","lorem ipsum","all-in-one solution","harness the power"];
 function audit(src){
@@ -181,8 +187,9 @@ document.getElementById("run").onclick=()=>{
   const verdict=score>=85?"Reads human-made. Ship it.":score>=70?"Mostly human. A few tells to sand off.":
     score>=50?"Mixed. A designer would spot the AI in seconds.":score>=30?"Strong AI-template smell.":
     "Textbook AI template. Start from a direction, not a prompt.";
-  r.innerHTML=`<div class="score">${score}/100</div><p>${verdict}</p>`+
-    out.map(f=>`<div class="finding"><b>-${f.p} ${f.rule}</b> — ${f.detail}<br><em>Fix:</em> ${f.fix}</div>`).join("");
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  r.innerHTML=`<div class="score">${score}/100</div><p>${esc(verdict)}</p>`+
+    out.map(f=>`<div class="finding"><b>-${f.p} ${esc(f.rule)}</b> — ${esc(f.detail)}<br><em>Fix:</em> ${esc(f.fix)}</div>`).join("");
 };
 </script>
 <script>(function(){var b=document.getElementById("themeToggle");function label(){b.textContent=document.documentElement.dataset.theme==="dark"?"LIGHT":"DARK"}label();b.addEventListener("click",function(){var next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;try{localStorage.setItem("theme",next)}catch(e){}label()})})();</script>
